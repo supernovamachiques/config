@@ -1,0 +1,30 @@
+{
+  "api_url": "https://theblessingautodetailingservices.com/js/api.php",
+  
+  "radio_stream": "https://stream.zeno.fm/wrgtjlo80ctvv",
+  "fallback_stream": "https://stream2.zeno.fm/wrgtjlo80ctvv", 
+  
+  "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-o1DERblClUrmqXim6cZpFRmO7Zu-u1o66_KKsLABsrXrc8XKF9kdwq1H2SfbQEatfuQMg6YcGio6aWyCNmkg6xv1r2CHm3eNZbjPhEqEKoQWl4YndKEO6v1lekyrKeYFSBo2Y-iHiY6Rq4T69Z3ONJj1-nXUnPcejyW-yVqNviFXz9VOzBjok_quiA8/s1600/fondo8.jpeg",
+  
+  "theme_color": "#FF0000",
+  
+  "station_name": "Supernova 92.7 FM",
+  
+  "event_mode": "none",
+  "event_message": "",
+  
+  "show_album_art": true,
+  "auto_update_interval": 5000,
+
+  "ui": {
+    "show_artist": true,
+    "show_title": true,
+    "rotate_art": true,
+    "art_border_radius": 120
+  },
+
+  "developer": {
+    "version": "1.0",
+    "updated_at": "2025-11-14"
+  }
+}
